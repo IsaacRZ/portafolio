@@ -215,17 +215,14 @@ p { margin: 0 0 1em; }
 .modal__media figcaption { color: var(--muted); font-size: .78rem; margin-top: .4rem; text-align: center; }
 
 /* ---------- Perfil para reclutadores (SPEC R10) ---------- */
-.hire { margin: -1rem 0 2rem; font-size: .92rem; color: var(--muted); }
+.hire { margin: -1rem 0 2rem; font-size: .92rem; }
 .hire a { color: var(--text); font-weight: 600; text-underline-offset: 3px; }
-.profile__head { display: grid; grid-template-columns: 1fr auto; gap: 2rem 3rem; align-items: end; }
+.profile__head { display: grid; grid-template-columns: 1fr auto; gap: 2rem 3rem; align-items: end; margin-bottom: 2.6rem; padding-bottom: 2rem; border-bottom: 1px solid var(--line); }
 .profile__head .lead { margin-bottom: 0; }
 .profile__cta { display: grid; gap: .6rem; justify-items: stretch; min-width: 15rem; }
 .profile__cta .btn { justify-content: center; }
 .profile__links { margin: .2rem 0 0; text-align: center; font-size: .92rem; }
 .profile__links a { color: var(--text); }
-.profile__facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 2.4rem 0; padding: 1.2rem 0; border-block: 1px solid var(--line); }
-.profile__facts dt { font: 600 .72rem var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: .3rem; }
-.profile__facts dd { margin: 0; font-size: .95rem; }
 .profile__grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 3rem; }
 .profile__grid h3 { font-family: var(--serif); font-size: 1.35rem; margin-bottom: 1rem; }
 .timeline { list-style: none; margin: 0 0 2rem; padding: 0; border-left: 2px solid var(--line); }
@@ -250,7 +247,6 @@ p { margin: 0 0 1em; }
   .steps { grid-template-columns: 1fr 1fr; }
   .hero__art { max-width: 400px; }
   .profile__head, .profile__grid { grid-template-columns: 1fr; }
-  .profile__facts { grid-template-columns: 1fr; }
 }
 @media (max-width: 720px) {
   .nav__toggle { display: block; }

@@ -4,12 +4,12 @@ Fuente de verdad del sitio. Si algo del sitio contradice esta spec, gana la spec
 
 ## Objetivo
 1. Conseguir clientes (pymes de Costa Rica) **solo con el sitio**: que un dueño de negocio entienda en < 30 s qué resuelvo, vea evidencia real y me escriba por WhatsApp para pedir el piloto gratuito.
-2. Conseguir empleo: que un reclutador encuentre en < 10 s el puesto objetivo, la experiencia con fechas, las habilidades y el CV para descargar.
+2. Abrir puertas laborales sin anunciarlo: que un reclutador encuentre en < 10 s la experiencia con fechas, las habilidades y el CV para descargar.
 
 ## Público
 Dueños de negocios de servicios (barberías, talleres, salones, clínicas pequeñas) y empresas con trámites/papeleo repetitivo (logística, aduanas, contabilidad). Idioma: español de Costa Rica.
 
-Segundo público: reclutadores de roles de automatización con IA, datos y cloud/infraestructura (Costa Rica híbrido o remoto). BIA se presenta como proyectos propios y se dice que busco tiempo completo (decisión del 2026-12-18).
+Segundo público: reclutadores de roles de automatización con IA, datos y cloud/infraestructura (Costa Rica híbrido o remoto). BIA se presenta como proyectos propios. El sitio no dice que busco empleo ni nombra un puesto objetivo: se evita que suene desesperado (decisión del 2026-12-18).
 
 ## Requisitos
 | ID | Requisito | Criterio de aceptación |
@@ -24,7 +24,7 @@ Segundo público: reclutadores de roles de automatización con IA, datos y cloud
 | R7 | Contacto | WhatsApp con mensaje prellenado, email, LinkedIn, GitHub |
 | R8 | Accesible y rápido | Sin dependencias externas de JS; respeta `prefers-reduced-motion`; navegable con teclado; modal cierra con Esc |
 | R9 | SEO básico | `<title>`, meta description, Open Graph, JSON-LD `ProfessionalService` |
-| R10 | Perfil para reclutadores | Sección `#perfil` enlazada desde el menú y el hero: puesto objetivo, experiencia con fechas, habilidades agrupadas con nivel real, CV en PDF (EN/ES) en `assets/cv/` sin nombres de clientes |
+| R10 | Trayectoria | Sección `#perfil` enlazada desde el menú ("Trayectoria") y el hero: experiencia con fechas, formación, habilidades agrupadas con nivel real, CV en PDF (EN/ES) en `assets/cv/` sin nombres de clientes |
 
 ## Reglas de contenido (no negociables)
 1. **Nada inventado.** BIA es pre-revenue; VUCE es piloto sin producción. Decirlo así.
