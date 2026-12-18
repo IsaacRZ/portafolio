@@ -17,8 +17,8 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Isaac Rodríguez · Automatización con IA para pymes. Piloto gratuito de 2 semanas.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#0b0f17">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2334d399'/><text x='50' y='68' font-size='52' text-anchor='middle' font-family='Arial' font-weight='bold' fill='%230b0f17'>IR</text></svg>">
+  <meta name="theme-color" content="#F5F1EA">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23F5F1EA'/><path d='M50 86 V52 M50 64 C50 50 34 46 30 34 M50 56 C50 44 64 40 70 26' fill='none' stroke='%231F1A17' stroke-width='8' stroke-linecap='round'/><circle cx='30' cy='32' r='9' fill='%231F1A17'/><circle cx='70' cy='24' r='11' fill='%23C8553D'/><circle cx='50' cy='86' r='7' fill='%231F1A17'/></svg>">
   <link rel="stylesheet" href="css/styles.css">
   <!-- Datos estructurados para buscadores (SPEC R9) -->
   <script type="application/ld+json">
@@ -41,7 +41,7 @@
   <header class="nav" id="top">
     <div class="wrap nav__inner">
       <a href="#top" class="brand" aria-label="Inicio">
-        <span class="brand__mark">IR</span><span class="brand__name">Isaac Rodríguez</span>
+        <svg class="brand__mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 86 V52 M50 64 C50 50 34 46 30 34 M50 56 C50 44 64 40 70 26" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"/><circle cx="30" cy="32" r="9" fill="currentColor"/><circle cx="70" cy="24" r="11" fill="#C8553D"/><circle cx="50" cy="86" r="7" fill="currentColor"/></svg><span class="brand__name">Isaac Rodríguez</span>
       </a>
       <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú">☰</button>
       <nav id="nav-links" class="nav__links" aria-label="Principal">
@@ -62,7 +62,7 @@
       <div class="wrap hero__grid">
         <div>
           <p class="eyebrow">Automatización con IA · Cartago, Costa Rica</p>
-          <h1>Menos trabajo repetitivo.<br><span class="accent shine">Sin perder el control.</span></h1>
+          <h1>Menos trabajo repetitivo.<br><em>Sin perder el control.</em></h1>
           <p class="lead">Automatizo las citas, los recordatorios, el papeleo y los reportes de tu negocio. La IA hace lo repetitivo; <strong>lo importante sigue en tus manos</strong>.</p>
           <div class="hero__cta">
             <a class="btn btn--shimmer js-whatsapp" href="#" target="_blank" rel="noopener">Quiero el piloto gratis por WhatsApp</a>
@@ -76,11 +76,19 @@
           </ul>
         </div>
 
-        <!-- Terminal animada: muestra un flujo típico (decorativa, aria-hidden) -->
-        <div class="terminal beam" aria-hidden="true">
-          <div class="terminal__bar"><span></span><span></span><span></span><em>flujo · recordatorios</em></div>
-          <pre class="terminal__body" id="terminal"></pre>
+        <!-- Tarjeta "un día con BIA": la idea central en una mirada (la máquina prepara, vos decidís).
+             Es ilustrativa: ejemplos de lo que hace cada sistema, no datos de clientes reales. -->
+        <div class="day" aria-label="Ejemplo de un día con tareas automatizadas">
+          <div class="day__head"><b>Un martes cualquiera</b><small>ejemplo</small></div>
+          <ul class="day__list">
+            <li><span class="day__ico" aria-hidden="true">📅</span><p>Recordatorio enviado a 8 clientes<small>Citas de mañana, sin escribir uno por uno</small></p><span class="day__ok">listo</span></li>
+            <li><span class="day__ico" aria-hidden="true">📄</span><p>Factura leída desde el correo<small>12 datos extraídos, 1 marcado para revisar</small></p><span class="day__ok">listo</span></li>
+            <li><span class="day__ico" aria-hidden="true">📊</span><p>Reporte de la semana<small>Qué subió, qué bajó y qué conviene mirar</small></p><span class="day__ok">listo</span></li>
+            <li class="is-you"><span class="day__ico" aria-hidden="true">✋</span><p><strong>Tu turno:</strong> revisar y aprobar el envío<small>Lo importante lo decidís vos</small></p><span class="day__wait">te espera</span></li>
+          </ul>
+          <p class="day__foot">La máquina hace lo repetitivo. <strong>Vos te quedás con lo importante.</strong></p>
         </div>
+      </div>
       </div>
     </section>
 
@@ -170,7 +178,7 @@
             </label>
           </form>
         </div>
-        <div class="calc__result beam" role="status" aria-live="polite">
+        <div class="calc__result" role="status" aria-live="polite">
           <p>Al mes podrías recuperar</p>
           <p class="big" id="r-hours">13 h</p>
           <p>equivalentes a</p>
@@ -184,13 +192,14 @@
     <!-- SOBRE MÍ -->
     <section id="sobre-mi" class="section">
       <div class="wrap about">
-        <div class="about__avatar" aria-hidden="true">IR</div>
+        <figure class="about__photo"><span aria-hidden="true">IR</span><!-- Poné tu foto en assets/foto-isaac.jpg; si no existe, la imagen se quita sola y quedan las iniciales. --><img src="assets/foto-isaac.jpg" alt="Isaac Rodríguez" width="440" height="550" onerror="this.remove()"></figure>
         <div>
           <p class="eyebrow">Quién está detrás</p>
           <h2>Isaac Rodríguez Zúñiga</h2>
           <p>Fui administrador de sistemas durante 3,5 años en Robert Bosch: servidores Linux, bases de datos y el correo corporativo de una plataforma usada en cinco países. Ahí aprendí que lo que no está probado no está terminado.</p>
           <p>Hoy aplico ese mismo rigor a automatizar procesos de negocio con IA desde <strong>BIA</strong>, mi emprendimiento en Cartago. No llego con una solución armada: primero me siento a entender cómo trabajás, qué te quita tiempo y hacia dónde querés llevar tu negocio. Las herramientas se eligen después, según lo que de verdad necesités.</p>
-          <p>Yo también estoy construyendo mi propio negocio, así que sé lo que pesa cada hora y cada colón. Me mueve aprender, crecer como persona y como emprendedor, y hacerlo junto a negocios que también quieren crecer. <strong>Si a tu negocio le va bien, a mí también.</strong></p>
+          <p>Yo también estoy construyendo mi propio negocio, así que sé lo que pesa cada hora y cada colón. Me mueve aprender, crecer como persona y como emprendedor, y hacerlo junto a negocios que también quieren crecer.</p>
+          <p class="quote">Si a tu negocio le va bien, a mí también.</p>
           <p class="muted">Diplomado en Big Data (en curso, CUC) · Técnico en servidores Linux · Diplomado en Electrónica · Español nativo, inglés C1.</p>
         </div>
       </div>
@@ -216,7 +225,7 @@
   <footer class="footer" id="contacto">
     <div class="wrap footer__inner">
       <div>
-        <p class="brand"><span class="brand__mark">IR</span><span class="brand__name">Isaac Rodríguez · BIA</span></p>
+        <p class="brand"><svg class="brand__mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 86 V52 M50 64 C50 50 34 46 30 34 M50 56 C50 44 64 40 70 26" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"/><circle cx="30" cy="32" r="9" fill="currentColor"/><circle cx="70" cy="24" r="11" fill="#C8553D"/><circle cx="50" cy="86" r="7" fill="currentColor"/></svg><span class="brand__name">Isaac Rodríguez · BIA</span></p>
         <p class="muted">Automatización con IA para pymes · Cartago, Costa Rica</p>
       </div>
       <ul class="contact">

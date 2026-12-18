@@ -1,5 +1,5 @@
 /**
- * Lógica del portafolio: enlaces de WhatsApp, menú móvil, terminal animada,
+ * Lógica del portafolio: enlaces de WhatsApp, menú móvil,
  * filtros + tarjetas + modal de proyectos y calculadora de ahorro.
  * Lee window.PROJECTS y window.CATEGORIES (definidos en js/projects.js).
  * Sin dependencias externas (SPEC R8).
@@ -42,44 +42,6 @@
       toggle.setAttribute("aria-expanded", "false");
     }
   });
-
-  // ---------- Terminal animada del hero (decorativa) ----------
-  var termLines = [
-    "$ nueva_cita --cliente \"María\" --hora 15:00",
-    "✓ horario libre (la base de datos impide choques)",
-    "✓ cita guardada",
-    "⏰ recordatorio programado: 24 h antes",
-    "⏰ recordatorio programado: 2 h antes",
-    "→ el dueño ve la agenda y decide",
-    "",
-    "$ procesar_factura factura.pdf",
-    "✓ remitente verificado (DMARC/DKIM)",
-    "✓ 12 campos extraídos · 1 marcado PENDIENTE",
-    "→ esperando revisión humana antes de enviar",
-  ];
-  var term = document.getElementById("terminal");
-  if (reduceMotion) {
-    term.textContent = termLines.join("\n");
-  } else {
-    var li = 0, ci = 0;
-    (function type() {
-      if (li >= termLines.length) {
-        // Pausa y reinicia el ciclo.
-        setTimeout(function () { term.textContent = ""; li = 0; ci = 0; type(); }, 4000);
-        return;
-      }
-      var line = termLines[li];
-      if (ci <= line.length) {
-        // Reescribe todo el contenido: líneas completas + la línea en curso.
-        term.textContent = termLines.slice(0, li).join("\n") + (li ? "\n" : "") + line.slice(0, ci) + "▌";
-        ci++;
-        setTimeout(type, line.charAt(0) === "$" ? 38 : 14);
-      } else {
-        li++; ci = 0;
-        setTimeout(type, 260);
-      }
-    })();
-  }
 
   // ---------- Proyectos: filtros, tarjetas y modal (SPEC R3) ----------
   var projects = window.PROJECTS || [];
