@@ -60,6 +60,7 @@
         <a href="#proyectos">Proyectos</a>
         <a href="#metodo">Cómo trabajo</a>
         <a href="#calculadora">Calculadora</a>
+        <a href="#perfil">Perfil</a>
         <a href="#piloto" class="btn btn--sm">Piloto gratis</a>
       </nav>
     </div>
@@ -78,6 +79,7 @@
             <a class="btn js-whatsapp" href="#" target="_blank" rel="noopener">Quiero el piloto gratis</a>
             <a class="btn btn--ghost" href="#proyectos">Ver proyectos</a>
           </div>
+          <p class="hire">¿Buscás contratar? <a href="#perfil">Ver mi perfil profesional y CV</a></p>
           <!-- Contadores animados; el texto final ya está en el HTML -->
           <ul class="facts" aria-label="Respaldo">
             <li><strong data-to="3.5" data-dec="1" data-suf=" años">3,5 años</strong><span>en infraestructura empresarial</span></li>
@@ -231,6 +233,56 @@
           <p>Yo también estoy construyendo mi propio negocio, así que sé lo que pesa cada hora y cada colón. Me mueve aprender, crecer como persona y como emprendedor, y hacerlo junto a negocios que también quieren crecer.</p>
           <p class="quote">Si a tu negocio le va bien, a mí también.</p>
           <p class="muted">Diplomado en Big Data (en curso, CUC) · Técnico en servidores Linux · Diplomado en Electrónica · Español nativo, inglés C1.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PERFIL PARA RECLUTADORES (SPEC R10): datos tomados del CV; la empresa aduanera va anónima. -->
+    <section id="perfil" class="section section--alt">
+      <div class="wrap">
+        <p class="eyebrow">Para reclutadores</p>
+        <div class="profile__head">
+          <div>
+            <h2>AI Automation &amp; Data Engineer</h2>
+            <p class="lead">Administrador de sistemas con más de 3 años en infraestructura empresarial en Robert Bosch, que hoy construye automatización con IA dentro de una disciplina de ingeniería: especificación primero, pruebas, revisión de seguridad y aprobación humana en los pasos críticos. <strong>Busco un puesto de tiempo completo.</strong></p>
+          </div>
+          <div class="profile__cta">
+            <a class="btn" href="assets/cv/Isaac_Rodriguez_Zuniga_CV_EN.pdf" download>Descargar CV (inglés)</a>
+            <a class="btn btn--ghost" href="assets/cv/Isaac_Rodriguez_Zuniga_CV_ES.pdf" download>CV en español</a>
+            <p class="profile__links"><a href="https://linkedin.com/in/isaacrodriguezz" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/IsaacRZ" target="_blank" rel="noopener">GitHub</a></p>
+          </div>
+        </div>
+
+        <dl class="profile__facts">
+          <div><dt>Busco</dt><dd>Automatización con IA · Ingeniería de datos · Cloud e infraestructura</dd></div>
+          <div><dt>Modalidad</dt><dd>Costa Rica (híbrido, desde Cartago) o remoto</dd></div>
+          <div><dt>Idiomas</dt><dd>Español nativo · Inglés C1, escrito y oral</dd></div>
+        </dl>
+
+        <div class="profile__grid">
+          <div>
+            <h3>Experiencia</h3>
+            <ol class="timeline">
+              <li><span class="timeline__date">Set 2026 – hoy</span><b>Logística aduanera y automatización (proyectos piloto)</b><small>Empresa de logística aduanera, Costa Rica</small><p>Trámites diarios de exportación en VUCE y TICA. Construí un piloto que automatiza el papeleo de exportación: Python, FastAPI, PostgreSQL, más de 1.300 pruebas en CI. El envío final y la firma quedan en manos de una persona.</p></li>
+              <li><span class="timeline__date">Oct 2025 – hoy</span><b>BIA · proyectos propios de automatización</b><small>Cartago, Costa Rica</small><p>Mi laboratorio de automatización con IA: plataforma de citas con PostgreSQL (la base de datos impide reservas dobles), n8n y Docker, probada de punta a punta. Piloto sin ingresos.</p></li>
+              <li><span class="timeline__date">Abr 2022 – Oct 2025</span><b>Administrador de sistemas</b><small>Robert Bosch GmbH, Costa Rica</small><p>Base de datos y plataforma de un sistema de tiquetes usado en 5 países: 15+ servidores Linux y 3 MariaDB. Automaticé la recuperación tras reinicios (cerca de 2 h/mes menos de trabajo manual) y migré el correo corporativo a Office 365 con autenticación por token de Entra ID.</p></li>
+            </ol>
+            <h3>Formación</h3>
+            <ul class="edu">
+              <li><b>Diplomado en Big Data</b> · Colegio Universitario de Cartago · en curso, fin previsto dic 2027</li>
+              <li><b>Técnico en Servidores Linux</b> · Universidad Juan Pablo II · 2021</li>
+              <li><b>Diplomado en Electrónica</b> · Colegio Universitario de Cartago · 2018–2021</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Habilidades</h3>
+            <div class="skills">
+              <div><h4>IA y automatización</h4><p>n8n · APIs de LLM (Groq / Llama) · salida estructurada · humano en el ciclo · desarrollo asistido con Claude Code</p></div>
+              <div><h4>Backend y datos</h4><p>Python (FastAPI, pytest) · PostgreSQL · MariaDB · Docker · Playwright · GitHub Actions · PySpark · Streamlit · R</p></div>
+              <div><h4>Sistemas y seguridad</h4><p>Linux / Bash · Entra ID · IMAPS · DMARC / DKIM · PRTG / SNMP · respaldos y recuperación</p></div>
+              <div class="skills__lab"><h4>En laboratorio (sin producción)</h4><p>Terraform · Kubernetes · Azure</p></div>
+            </div>
+          </div>
         </div>
       </div>
     </section>

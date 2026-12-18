@@ -214,12 +214,43 @@ p { margin: 0 0 1em; }
 .modal__media img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); }
 .modal__media figcaption { color: var(--muted); font-size: .78rem; margin-top: .4rem; text-align: center; }
 
+/* ---------- Perfil para reclutadores (SPEC R10) ---------- */
+.hire { margin: -1rem 0 2rem; font-size: .92rem; color: var(--muted); }
+.hire a { color: var(--text); font-weight: 600; text-underline-offset: 3px; }
+.profile__head { display: grid; grid-template-columns: 1fr auto; gap: 2rem 3rem; align-items: end; }
+.profile__head .lead { margin-bottom: 0; }
+.profile__cta { display: grid; gap: .6rem; justify-items: stretch; min-width: 15rem; }
+.profile__cta .btn { justify-content: center; }
+.profile__links { margin: .2rem 0 0; text-align: center; font-size: .92rem; }
+.profile__links a { color: var(--text); }
+.profile__facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 2.4rem 0; padding: 1.2rem 0; border-block: 1px solid var(--line); }
+.profile__facts dt { font: 600 .72rem var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: .3rem; }
+.profile__facts dd { margin: 0; font-size: .95rem; }
+.profile__grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 3rem; }
+.profile__grid h3 { font-family: var(--serif); font-size: 1.35rem; margin-bottom: 1rem; }
+.timeline { list-style: none; margin: 0 0 2rem; padding: 0; border-left: 2px solid var(--line); }
+.timeline li { position: relative; padding: 0 0 1.5rem 1.4rem; }
+.timeline li::before { content: ""; position: absolute; left: -7px; top: .35rem; width: 12px; height: 12px; border-radius: 50%; background: var(--bg-alt); border: 2px solid var(--accent); }
+.timeline__date { display: block; font: .78rem var(--mono); color: var(--muted); }
+.timeline b { display: block; font-size: 1.02rem; }
+.timeline small { display: block; color: var(--accent-2-dark); margin-bottom: .35rem; }
+.timeline p { margin: 0; font-size: .92rem; color: var(--text-soft); }
+.edu { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; font-size: .92rem; color: var(--text-soft); }
+.edu b { color: var(--text); }
+.skills { display: grid; gap: .9rem; }
+.skills > div { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 1rem 1.1rem; }
+.skills h4 { margin: 0 0 .35rem; font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--accent-2-dark); }
+.skills p { margin: 0; font-size: .92rem; }
+.skills__lab { border-style: dashed !important; background: transparent !important; }
+
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
   .hero__grid, .calc { grid-template-columns: 1fr; }
   .cards3 { grid-template-columns: 1fr; }
   .steps { grid-template-columns: 1fr 1fr; }
   .hero__art { max-width: 400px; }
+  .profile__head, .profile__grid { grid-template-columns: 1fr; }
+  .profile__facts { grid-template-columns: 1fr; }
 }
 @media (max-width: 720px) {
   .nav__toggle { display: block; }

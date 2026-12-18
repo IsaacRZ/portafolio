@@ -3,10 +3,13 @@
 Fuente de verdad del sitio. Si algo del sitio contradice esta spec, gana la spec.
 
 ## Objetivo
-Conseguir clientes (pymes de Costa Rica) **solo con el sitio**: que un dueño de negocio entienda en < 30 s qué resuelvo, vea evidencia real y me escriba por WhatsApp para pedir el piloto gratuito.
+1. Conseguir clientes (pymes de Costa Rica) **solo con el sitio**: que un dueño de negocio entienda en < 30 s qué resuelvo, vea evidencia real y me escriba por WhatsApp para pedir el piloto gratuito.
+2. Conseguir empleo: que un reclutador encuentre en < 10 s el puesto objetivo, la experiencia con fechas, las habilidades y el CV para descargar.
 
 ## Público
 Dueños de negocios de servicios (barberías, talleres, salones, clínicas pequeñas) y empresas con trámites/papeleo repetitivo (logística, aduanas, contabilidad). Idioma: español de Costa Rica.
+
+Segundo público: reclutadores de roles de automatización con IA, datos y cloud/infraestructura (Costa Rica híbrido o remoto). BIA se presenta como proyectos propios y se dice que busco tiempo completo (decisión del 2026-12-18).
 
 ## Requisitos
 | ID | Requisito | Criterio de aceptación |
@@ -21,10 +24,11 @@ Dueños de negocios de servicios (barberías, talleres, salones, clínicas peque
 | R7 | Contacto | WhatsApp con mensaje prellenado, email, LinkedIn, GitHub |
 | R8 | Accesible y rápido | Sin dependencias externas de JS; respeta `prefers-reduced-motion`; navegable con teclado; modal cierra con Esc |
 | R9 | SEO básico | `<title>`, meta description, Open Graph, JSON-LD `ProfessionalService` |
+| R10 | Perfil para reclutadores | Sección `#perfil` enlazada desde el menú y el hero: puesto objetivo, experiencia con fechas, habilidades agrupadas con nivel real, CV en PDF (EN/ES) en `assets/cv/` sin nombres de clientes |
 
 ## Reglas de contenido (no negociables)
 1. **Nada inventado.** BIA es pre-revenue; VUCE es piloto sin producción. Decirlo así.
-2. Ningún nombre de cliente, factura, cédula ni captura de portal gubernamental.
+2. Ningún nombre de cliente, factura, cédula ni captura de portal gubernamental. Vale también para los CV publicados: son copias anónimas de los originales.
 3. Cifras: solo las que están en el CV (p. ej. 1.300+ tests, ~2 h/mes ahorradas en Bosch, 15+ servidores, 5 países). Estimaciones van rotuladas "estimado".
 4. No mencionar conflictos laborales.
 5. Al hablar de desarrollo asistido por IA, nombrar **Claude Code**.
