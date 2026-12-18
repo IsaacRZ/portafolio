@@ -44,10 +44,10 @@ window.PROJECTS = [
       "Enlace público de reserva conectado a la agenda.",
       "La base de datos impide dos citas en el mismo horario: no depende de que alguien se acuerde.",
       "Recordatorios automáticos 24 h y 2 h antes, sin mensajes duplicados.",
-      "Alertas si algo falla y respaldos automáticos. Todo autoalojado, con costo operativo bajo.",
+      "Alertas si algo falla y respaldos automáticos, para que la agenda no se pierda.",
     ],
     human: "El dueño ve y controla la agenda; la automatización solo avisa y ordena.",
-    metrics: ["Probado de punta a punta", "Autoalojado: sin pagar licencias por usuario"],
+    metrics: ["Probado de punta a punta", "Cero reservas dobles por diseño"],
   },
   {
     // Fuente: Documents/Business/Cementerio (README, esquema SQL, rutas de la app). Cliente anonimizado.
