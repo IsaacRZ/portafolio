@@ -9,7 +9,7 @@ Fuente de verdad del sitio. Si algo del sitio contradice esta spec, gana la spec
 ## Público
 Dueños de negocios de servicios (barberías, talleres, salones, clínicas pequeñas) y empresas con trámites/papeleo repetitivo (logística, aduanas, contabilidad). Idioma: español de Costa Rica.
 
-Segundo público: reclutadores de roles de automatización con IA, datos y cloud/infraestructura (Costa Rica híbrido o remoto). BIA se presenta como proyectos propios. El sitio no dice que busco empleo ni nombra un puesto objetivo: se evita que suene desesperado (decisión del 2026-12-18).
+Segundo público: reclutadores de roles de automatización con IA, datos y cloud/infraestructura (Costa Rica híbrido o remoto). BIA se presenta como período de reconversión (Oct 2025 – Set 2026, proyectos propios junto al diplomado) que sigue como laboratorio personal sin clientes activos. El sitio no dice que busco empleo ni nombra un puesto objetivo: se evita que suene desesperado (decisión del 2026-12-18).
 
 ## Requisitos
 | ID | Requisito | Criterio de aceptación |
