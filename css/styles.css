@@ -62,35 +62,55 @@ p { margin: 0 0 1em; }
 .nav__links a:not(.btn):hover { color: var(--text); }
 .nav__toggle { display: none; background: none; border: 1px solid var(--line); color: var(--text); font-size: 1.2rem; border-radius: 10px; padding: .3em .6em; cursor: pointer; }
 
-/* ---------- Hero ---------- */
-.hero { position: relative; overflow: hidden; padding: clamp(3rem, 8vw, 6rem) 0 4.5rem;
-  background: radial-gradient(700px 420px at 88% 12%, rgba(122, 139, 111, .16), transparent 65%), radial-gradient(600px 400px at 5% 95%, rgba(200, 85, 61, .10), transparent 60%); }
-.hero__grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1.1fr .9fr; gap: 3.5rem; align-items: center; }
-.hero h1 em { font-style: italic; color: var(--accent); }
-.hero__cta { display: flex; flex-wrap: wrap; gap: .8rem; margin: 1.8rem 0 2rem; }
-.facts { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .6rem 1.6rem; color: var(--muted); font-size: .92rem; }
-.facts strong { color: var(--text); font-family: var(--serif); font-size: 1.05rem; }
+/* ---------- Íconos (Lucide, trazo) ---------- */
+.ico { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; vertical-align: -.2em; flex: none; }
 
-/* Tarjeta del hero: "un día con BIA". Muestra la idea central: la máquina prepara, la persona decide. */
-.day { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 1.4rem 1.4rem 1.2rem; box-shadow: 0 30px 60px -34px rgba(60, 40, 25, .45); }
-.day::before { content: ""; position: absolute; inset: 14px -14px -14px 14px; z-index: -1; border-radius: 22px; background: var(--accent-2); opacity: .22; }
-.day__head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
-.day__head b { font-family: var(--serif); font-size: 1.15rem; }
-.day__head small { color: var(--muted); font: .75rem var(--mono); }
-.day__list { list-style: none; margin: 0; padding: 0; display: grid; gap: .65rem; }
-.day__list li { display: grid; grid-template-columns: 2.2rem 1fr auto; gap: .75rem; align-items: center; padding: .7rem .8rem; border: 1px solid var(--line); border-radius: 14px; background: var(--bg);
-  animation: rise .6s ease both; }
-.day__list li:nth-child(2) { animation-delay: .15s; }
-.day__list li:nth-child(3) { animation-delay: .3s; }
-.day__list li:nth-child(4) { animation-delay: .45s; }
-.day__ico { width: 2.2rem; height: 2.2rem; border-radius: 10px; display: grid; place-items: center; font-size: 1.05rem; background: #EFE6D8; }
-.day__list p { margin: 0; font-size: .9rem; line-height: 1.35; }
-.day__list p small { display: block; color: var(--muted); font-size: .78rem; }
-.day__ok { font: 700 .7rem var(--mono); color: var(--accent-2-dark); background: rgba(122, 139, 111, .16); border-radius: 999px; padding: .2em .65em; white-space: nowrap; }
-.day__wait { font: 700 .7rem var(--mono); color: var(--accent); background: rgba(200, 85, 61, .12); border-radius: 999px; padding: .2em .65em; white-space: nowrap; }
-.day__list li.is-you { border-color: var(--accent); background: #FBEFE9; }
-.day__foot { margin: 1rem 0 0; color: var(--muted); font-size: .85rem; text-align: center; }
-.day__foot strong { color: var(--text); }
+/* ---------- Hero ---------- */
+.hero { position: relative; overflow: hidden; padding: clamp(2.5rem, 6vw, 4.5rem) 0 clamp(3rem, 7vw, 5rem); }
+.hero__grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+.hello { display: inline-flex; align-items: center; gap: .5rem; margin: 0 0 1.6rem; padding: .35rem .9rem .35rem .35rem; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; font-size: .9rem; color: var(--text-soft); }
+.hello__av { width: 1.9rem; height: 1.9rem; border-radius: 50%; display: grid; place-items: center; background: var(--accent-2); color: var(--accent-ink); font: 700 .72rem var(--serif); }
+.hello__sep { color: var(--line); }
+.hello .ico { color: var(--accent); width: 1em; height: 1em; }
+.hero h1 { font-size: clamp(2.3rem, 4.6vw, 3.5rem); line-height: 1.06; letter-spacing: -.022em; margin-bottom: .55em; }
+.hero h1 em { font-style: italic; font-weight: 400; color: var(--accent); }
+/* Subrayado "a mano" bajo "control": se dibuja una vez al cargar. */
+.scribble { position: relative; white-space: nowrap; }
+.scribble svg { position: absolute; left: -2%; bottom: -.12em; width: 104%; height: .32em; overflow: visible; }
+.scribble path { fill: none; stroke: var(--accent-2); stroke-width: 5; stroke-linecap: round; stroke-dasharray: 220; stroke-dashoffset: 220; animation: draw .9s .5s ease-out forwards; }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+.hero__cta { display: flex; flex-wrap: wrap; gap: .8rem; margin: 1.8rem 0 2.2rem; }
+.facts { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 0; color: var(--muted); font-size: .85rem; line-height: 1.35; }
+.facts li { padding: 0 1.4rem; border-left: 1px solid var(--line); max-width: 13em; }
+.facts li:first-child { padding-left: 0; border-left: 0; }
+.facts strong { display: block; color: var(--text); font: 700 1.45rem/1.2 var(--serif); margin-bottom: .15rem; }
+
+/* Escena: un teléfono con un recordatorio real de cita + nota de "lo que decidís vos". */
+.scene { position: relative; margin: 0; padding: 1.5rem 0 6.5rem; display: grid; justify-items: center; }
+.scene__blob { position: absolute; inset: 6% 2% 4% 10%; border-radius: 46% 54% 42% 58% / 52% 44% 56% 48%; background: #E3E8DB; z-index: 0; }
+.phone { position: relative; z-index: 1; width: min(330px, 100%); background: #FFFDF9; border: 1px solid var(--line); border-radius: 30px; padding: .6rem; box-shadow: 0 40px 70px -40px rgba(60, 40, 25, .55); animation: rise .7s ease both; }
+.phone__top { display: flex; align-items: center; gap: .7rem; padding: .7rem .8rem .8rem; border-bottom: 1px solid var(--line); }
+.phone__top b { display: block; font-size: .92rem; }
+.phone__top small { color: var(--muted); font-size: .74rem; }
+.phone__av { width: 2.3rem; height: 2.3rem; border-radius: 50%; display: grid; place-items: center; background: var(--text); color: var(--bg); font: 700 .75rem var(--serif); }
+.chat { background: #F3EEE5; border-radius: 0 0 22px 22px; padding: .9rem .8rem 1rem; display: grid; gap: .55rem; }
+.day-sep { justify-self: center; margin: 0; font-size: .68rem; color: var(--muted); background: #FFFDF9; border-radius: 999px; padding: .1rem .6rem; }
+.msg { margin: 0; max-width: 86%; padding: .55rem .75rem .4rem; border-radius: 14px; font-size: .86rem; line-height: 1.4; }
+.msg--in { background: #FFFDF9; border-top-left-radius: 4px; animation: rise .5s .5s ease both; }
+.msg--out { justify-self: end; background: #DCE5D3; border-top-right-radius: 4px; animation: rise .5s 1.4s ease both; }
+.msg__t { display: block; text-align: right; font-size: .66rem; color: var(--muted); margin-top: .15rem; }
+.msg__t .ico { color: #4F8BC9; width: 1.1em; height: 1.1em; }
+.quick { display: flex; gap: .4rem; animation: rise .5s .9s ease both; }
+.quick span { flex: 1; text-align: center; font-size: .78rem; font-weight: 600; color: var(--accent-2-dark); background: #FFFDF9; border: 1px solid var(--line); border-radius: 10px; padding: .35rem; }
+.quick span:first-child { border-color: var(--accent-2); }
+.sys { justify-self: center; margin: .2rem 0 0; font-size: .72rem; color: var(--accent-2-dark); font-weight: 600; animation: rise .5s 1.9s ease both; }
+.chip { position: absolute; z-index: 2; display: inline-flex; align-items: center; gap: .45rem; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: .45rem .85rem; font-size: .8rem; font-weight: 600; box-shadow: var(--shadow); }
+.chip--bell { top: .4rem; right: 0; transform: rotate(2deg); }
+.chip--bell .ico { color: var(--accent); }
+.note { position: absolute; z-index: 2; left: 0; bottom: .2rem; width: 205px; display: flex; gap: .6rem; align-items: flex-start; background: var(--text); color: #EDE6DB; border-radius: 14px; padding: .85rem .9rem; transform: rotate(-3deg); box-shadow: 0 20px 40px -22px rgba(31, 26, 23, .7); font-size: .8rem; line-height: 1.4; }
+.note .ico { color: #E9A58F; width: 1.3em; height: 1.3em; margin-top: .1rem; }
+.note p { margin: 0; }
+.note b { display: block; color: #FFFDF9; font-size: .88rem; margin-bottom: .1rem; }
 @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 
 /* ---------- Secciones ---------- */
@@ -100,11 +120,16 @@ p { margin: 0 0 1em; }
 .reveal.is-visible { opacity: 1; transform: none; }
 
 .cards3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin-top: 2rem; }
-.service { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.6rem; box-shadow: var(--shadow); }
-.service__icon { font-size: 1.8rem; margin-bottom: .6rem; }
-.service h3 { font-family: var(--serif); font-size: 1.3rem; }
-.service__pain { color: #9A3B28; font-size: .95rem; font-style: italic; }
-.service__out { color: var(--accent-2-dark); font-weight: 700; margin: 0; }
+.service { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 1.7rem 1.6rem 1.5rem; display: flex; flex-direction: column; transition: transform .2s, border-color .2s; }
+.service:hover { transform: translateY(-3px); border-color: var(--accent-2); }
+.service__icon { width: 2.9rem; height: 2.9rem; border-radius: 14px; display: grid; place-items: center; background: #F6E3DC; color: var(--accent); margin-bottom: 1.1rem; }
+.service:nth-child(2) .service__icon { background: #E3E8DB; color: var(--accent-2-dark); }
+.service:nth-child(3) .service__icon { background: #EFE3C8; color: #8A6A1F; }
+.service__icon .ico { width: 1.45rem; height: 1.45rem; }
+.service h3 { font-family: var(--serif); font-size: 1.35rem; margin-bottom: .35em; }
+.service__pain { color: var(--muted); font-size: .92rem; margin-bottom: .9em; }
+.service > p:not([class]) { flex: 1; }
+.service__out { margin: .4rem 0 0; padding-top: 1rem; border-top: 1px dashed var(--line); color: var(--accent-2-dark); font-weight: 700; font-size: .95rem; }
 
 /* ---------- Proyectos ---------- */
 .filters { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.5rem 0 1.8rem; }
@@ -138,7 +163,7 @@ p { margin: 0 0 1em; }
 .modal .human { border-left: 3px solid var(--accent); padding-left: .9rem; }
 .modal .btn { margin-top: 1.2rem; }
 .modal__repo { margin-right: .5rem; }
-.modal__close { position: sticky; top: 0; float: right; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 50%; width: 38px; height: 38px; cursor: pointer; font-size: 1rem; }
+.modal__close { position: sticky; top: 0; float: right; display: grid; place-items: center; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 50%; width: 38px; height: 38px; cursor: pointer; font-size: 1rem; }
 
 /* ---------- Método ---------- */
 .steps { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
@@ -185,20 +210,13 @@ p { margin: 0 0 1em; }
 .contact a:hover { color: var(--accent); }
 
 /* Botón flotante de WhatsApp */
-.fab { position: fixed; right: 18px; bottom: 18px; width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; font-size: 1.6rem; text-decoration: none; background: #25d366; box-shadow: 0 10px 30px -8px rgba(37, 211, 102, .7); z-index: 60; transition: transform .2s; }
+.fab { position: fixed; right: 18px; bottom: 18px; width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; font-size: 1.6rem; color: #fff; text-decoration: none; background: #25d366; box-shadow: 0 10px 30px -8px rgba(37, 211, 102, .7); z-index: 60; transition: transform .2s; }
 .fab:hover { transform: scale(1.08); }
 
 /* =====================================================================
    Efectos suaves (ideas de Magic UI, MIT, recreadas en CSS puro).
    En este tema se usan menos y más tranquilos. Se apagan con prefers-reduced-motion.
    ===================================================================== */
-
-/* Fondo de puntos muy sutil en el hero. */
-.hero__bg { position: absolute; inset: 0; z-index: 0; pointer-events: none;
-  background-image: radial-gradient(rgba(107, 98, 90, .22) 1px, transparent 1px);
-  background-size: 24px 24px;
-  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 25%, transparent 78%);
-          mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 25%, transparent 78%); }
 
 /* Destello en el botón principal. */
 .btn--shimmer { position: relative; overflow: hidden; isolation: isolate; }
@@ -236,7 +254,7 @@ p { margin: 0 0 1em; }
   .hero__grid, .calc { grid-template-columns: 1fr; }
   .cards3 { grid-template-columns: 1fr; }
   .steps { grid-template-columns: 1fr 1fr; }
-  .day { max-width: 520px; }
+  .scene { max-width: 480px; justify-self: center; width: 100%; }
 }
 @media (max-width: 720px) {
   .nav__toggle { display: block; }
@@ -246,7 +264,10 @@ p { margin: 0 0 1em; }
   .steps { grid-template-columns: 1fr; }
   .about { grid-template-columns: 1fr; }
   .about__photo { width: 150px; }
-  .day::before { display: none; }
+  .facts { grid-template-columns: 1fr 1fr 1fr; }
+  .facts li { padding: 0 .8rem; }
+  .note { width: 180px; left: -4px; }
+  .chip--bell { right: -4px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
