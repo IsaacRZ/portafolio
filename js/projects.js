@@ -81,7 +81,7 @@ window.PROJECTS = [
     category: "ia",
     year: "2026",
     status: "MVP",
-    stack: ["Python", "Llama 3.3 70B (Groq)", "Salidas estructuradas", "HTML"],
+    stack: ["n8n", "Llama 3.3 70B (Groq)", "Salidas estructuradas", "HTML"],
     summary:
       "Tus datos se convierten en un reporte que se lee como lo explicaría una persona: qué subió, qué bajó y qué conviene revisar.",
     problem:
