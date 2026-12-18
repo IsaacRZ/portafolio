@@ -151,6 +151,8 @@
       '<h4>Qué queda en manos humanas</h4><p class="human">' + esc(p.human) + "</p>" +
       (p.metrics && p.metrics.length ? "<h4>Datos</h4><ul class=\"metrics\">" + p.metrics.map(function (m) { return "<li>" + esc(m) + "</li>"; }).join("") + "</ul>" : "") +
       '<div class="tags">' + p.stack.map(function (s) { return "<span>" + esc(s) + "</span>"; }).join("") + "</div>" +
+      // Enlace al código solo para repos públicos (campo opcional `repo`).
+      (p.repo ? '<a class="btn btn--ghost modal__repo" target="_blank" rel="noopener" href="' + esc(p.repo) + '">Ver código en GitHub ↗</a> ' : "") +
       '<a class="btn js-whatsapp" target="_blank" rel="noopener" href="' + waUrl + '">Quiero algo así para mi negocio</a>';
     modal.showModal();
     document.getElementById("modal-close").focus();

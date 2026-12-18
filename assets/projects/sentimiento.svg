@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Segoe UI, Arial, sans-serif">
+  <!-- Ilustración: comentarios → 4 métodos comparados. Conteos reales del notebook (203 comentarios). -->
+  <rect width="640" height="360" rx="20" fill="#0e1422"/>
+
+  <!-- Comentarios -->
+  <g font-size="11.5">
+    <rect x="24" y="36" width="200" height="58" rx="14" fill="#151c2c" stroke="#34d399" stroke-opacity=".5"/>
+    <text x="40" y="60" fill="#e7ecf5">"Excelente atención,</text><text x="40" y="78" fill="#e7ecf5">volvería sin duda"</text>
+    <circle cx="206" cy="42" r="12" fill="#34d399"/><text x="206" y="47" font-size="13" text-anchor="middle" fill="#052e1f" font-weight="800">+</text>
+
+    <rect x="24" y="108" width="200" height="58" rx="14" fill="#151c2c" stroke="#f87171" stroke-opacity=".5"/>
+    <text x="40" y="132" fill="#e7ecf5">"Tardaron demasiado</text><text x="40" y="150" fill="#e7ecf5">en responder"</text>
+    <circle cx="206" cy="114" r="12" fill="#f87171"/><text x="206" y="119" font-size="14" text-anchor="middle" fill="#3b0d0d" font-weight="800">−</text>
+
+    <rect x="24" y="180" width="200" height="58" rx="14" fill="#151c2c" stroke="#9aa6bd" stroke-opacity=".5"/>
+    <text x="40" y="204" fill="#e7ecf5">"Llegó el martes,</text><text x="40" y="222" fill="#e7ecf5">como decía"</text>
+    <circle cx="206" cy="186" r="12" fill="#9aa6bd"/><text x="206" y="191" font-size="13" text-anchor="middle" fill="#0e1422" font-weight="800">=</text>
+  </g>
+  <rect x="24" y="256" width="200" height="80" rx="14" fill="#151c2c" stroke="#243049"/>
+  <text x="40" y="282" fill="#e7ecf5" font-size="12" font-weight="700">203 comentarios</text>
+  <text x="40" y="302" fill="#9aa6bd" font-size="10.5">guardados en SQL Server</text>
+  <text x="40" y="320" fill="#9aa6bd" font-size="10.5">comentarios de ejemplo arriba</text>
+
+  <!-- Comparación de métodos (conteos reales) -->
+  <rect x="240" y="24" width="376" height="312" rx="14" fill="#151c2c" stroke="#243049"/>
+  <text x="258" y="54" fill="#e7ecf5" font-size="13" font-weight="700">4 métodos, mismos comentarios</text>
+  <g font-size="10">
+    <rect x="258" y="66" width="10" height="10" rx="2" fill="#34d399"/><text x="272" y="75" fill="#9aa6bd">Positivo</text>
+    <rect x="326" y="66" width="10" height="10" rx="2" fill="#f87171"/><text x="340" y="75" fill="#9aa6bd">Negativo</text>
+    <rect x="398" y="66" width="10" height="10" rx="2" fill="#9aa6bd"/><text x="412" y="75" fill="#9aa6bd">Neutro</text>
+  </g>
+  <!-- Escala: 1 comentario = 1 px de alto; base y=300 -->
+  <line x1="258" y1="300" x2="598" y2="300" stroke="#2b3a57"/>
+  <g>
+    <rect x="272" y="185" width="18" height="115" rx="3" fill="#34d399"/><rect x="292" y="233" width="18" height="67" rx="3" fill="#f87171"/><rect x="312" y="279" width="18" height="21" rx="3" fill="#9aa6bd"/>
+    <rect x="356" y="194" width="18" height="106" rx="3" fill="#34d399"/><rect x="376" y="219" width="18" height="81" rx="3" fill="#f87171"/><rect x="396" y="284" width="18" height="16" rx="3" fill="#9aa6bd"/>
+    <rect x="440" y="197" width="18" height="103" rx="3" fill="#34d399"/><rect x="460" y="235" width="18" height="65" rx="3" fill="#f87171"/><rect x="480" y="265" width="18" height="35" rx="3" fill="#9aa6bd"/>
+    <rect x="524" y="197" width="18" height="103" rx="3" fill="#34d399"/><rect x="544" y="202" width="18" height="98" rx="3" fill="#f87171"/><rect x="564" y="298" width="18" height="2" rx="1" fill="#9aa6bd"/>
+  </g>
+  <g font-size="10.5" fill="#c9d3e6" text-anchor="middle">
+    <text x="301" y="318">TextBlob</text><text x="385" y="318">VADER</text><text x="469" y="318">spaCy+TB</text><text x="553" y="318">BERT (HF)</text>
+  </g>
+  <g font-size="9.5" fill="#9aa6bd" text-anchor="middle">
+    <text x="281" y="180">115</text><text x="365" y="189">106</text><text x="449" y="192">103</text><text x="533" y="192">103</text>
+    <text x="553" y="197">98</text>
+  </g>
+  <rect x="258" y="96" width="340" height="56" rx="10" fill="#f59e0b" fill-opacity=".08" stroke="#f59e0b" stroke-opacity=".45"/>
+  <text x="274" y="120" fill="#fbbf24" font-size="11.5" font-weight="700">Los métodos no coinciden</text>
+  <text x="274" y="138" fill="#c9d3e6" font-size="10.5">BERT casi no ve neutros (2); spaCy+TextBlob ve 35</text>
+</svg>

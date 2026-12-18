@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Segoe UI, Arial, sans-serif">
+  <!-- Ilustración del sistema de gestión: menú de módulos + mapa de lotes por estado. Datos genéricos, sin nombres. -->
+  <rect width="640" height="360" rx="20" fill="#0e1422"/>
+  <rect x="24" y="24" width="592" height="312" rx="14" fill="#151c2c" stroke="#243049"/>
+
+  <!-- Menú lateral -->
+  <rect x="24" y="24" width="150" height="312" rx="14" fill="#111725"/>
+  <rect x="160" y="24" width="14" height="312" fill="#111725"/>
+  <rect x="42" y="42" width="26" height="26" rx="8" fill="#34d399"/>
+  <text x="78" y="60" fill="#e7ecf5" font-size="13" font-weight="700">Gestión</text>
+  <g font-size="12">
+    <text x="48" y="104" fill="#9aa6bd">▦  Panel</text>
+    <text x="48" y="134" fill="#9aa6bd">☺  Clientes</text>
+    <text x="48" y="164" fill="#9aa6bd">✎  Contratos</text>
+    <rect x="36" y="178" width="126" height="28" rx="8" fill="#34d399" fill-opacity=".14"/>
+    <text x="48" y="196" fill="#34d399" font-weight="700">◫  Propiedades</text>
+    <text x="48" y="226" fill="#9aa6bd">$  Facturación</text>
+    <text x="48" y="256" fill="#9aa6bd">⟳  Pagos</text>
+  </g>
+  <rect x="36" y="290" width="126" height="28" rx="14" fill="none" stroke="#60a5fa" stroke-opacity=".6"/>
+  <text x="99" y="308" fill="#93c5fd" font-size="10.5" font-weight="600" text-anchor="middle">✓ Bitácora de cambios</text>
+
+  <!-- Encabezado -->
+  <text x="196" y="58" fill="#e7ecf5" font-size="15" font-weight="700">Mapa de lotes</text>
+  <text x="196" y="76" fill="#9aa6bd" font-size="11">Sector A · vista de ejemplo</text>
+  <g font-size="10.5">
+    <rect x="404" y="48" width="10" height="10" rx="2" fill="#34d399"/><text x="418" y="57" fill="#9aa6bd">Disponible</text>
+    <rect x="484" y="48" width="10" height="10" rx="2" fill="#60a5fa"/><text x="498" y="57" fill="#9aa6bd">Ocupado</text>
+    <rect x="552" y="48" width="10" height="10" rx="2" fill="#f59e0b"/><text x="566" y="57" fill="#9aa6bd">Reservado</text>
+  </g>
+
+  <!-- Cuadrícula de lotes: 8 columnas x 5 filas -->
+  <g>
+    <g fill="#60a5fa" fill-opacity=".75">
+      <rect x="196" y="96" width="40" height="30" rx="5"/><rect x="244" y="96" width="40" height="30" rx="5"/>
+      <rect x="340" y="96" width="40" height="30" rx="5"/><rect x="436" y="96" width="40" height="30" rx="5"/>
+      <rect x="196" y="134" width="40" height="30" rx="5"/><rect x="292" y="134" width="40" height="30" rx="5"/>
+      <rect x="388" y="134" width="40" height="30" rx="5"/><rect x="532" y="134" width="40" height="30" rx="5"/>
+      <rect x="244" y="172" width="40" height="30" rx="5"/><rect x="340" y="172" width="40" height="30" rx="5"/>
+      <rect x="484" y="172" width="40" height="30" rx="5"/><rect x="196" y="210" width="40" height="30" rx="5"/>
+      <rect x="388" y="210" width="40" height="30" rx="5"/><rect x="436" y="210" width="40" height="30" rx="5"/>
+      <rect x="292" y="248" width="40" height="30" rx="5"/><rect x="532" y="248" width="40" height="30" rx="5"/>
+    </g>
+    <g fill="#34d399" fill-opacity=".75">
+      <rect x="292" y="96" width="40" height="30" rx="5"/><rect x="388" y="96" width="40" height="30" rx="5"/>
+      <rect x="532" y="96" width="40" height="30" rx="5"/><rect x="244" y="134" width="40" height="30" rx="5"/>
+      <rect x="436" y="134" width="40" height="30" rx="5"/><rect x="196" y="172" width="40" height="30" rx="5"/>
+      <rect x="388" y="172" width="40" height="30" rx="5"/><rect x="532" y="172" width="40" height="30" rx="5"/>
+      <rect x="244" y="210" width="40" height="30" rx="5"/><rect x="340" y="210" width="40" height="30" rx="5"/>
+      <rect x="196" y="248" width="40" height="30" rx="5"/><rect x="388" y="248" width="40" height="30" rx="5"/>
+      <rect x="484" y="248" width="40" height="30" rx="5"/>
+    </g>
+    <g fill="#f59e0b" fill-opacity=".8">
+      <rect x="484" y="96" width="40" height="30" rx="5"/><rect x="340" y="134" width="40" height="30" rx="5"/>
+      <rect x="484" y="134" width="40" height="30" rx="5"/><rect x="292" y="172" width="40" height="30" rx="5"/>
+      <rect x="436" y="172" width="40" height="30" rx="5"/><rect x="292" y="210" width="40" height="30" rx="5"/>
+      <rect x="484" y="210" width="40" height="30" rx="5"/><rect x="532" y="210" width="40" height="30" rx="5"/>
+      <rect x="244" y="248" width="40" height="30" rx="5"/><rect x="340" y="248" width="40" height="30" rx="5"/>
+      <rect x="436" y="248" width="40" height="30" rx="5"/>
+    </g>
+  </g>
+  <!-- Lote seleccionado con ficha -->
+  <rect x="340" y="210" width="40" height="30" rx="5" fill="none" stroke="#e7ecf5" stroke-width="2"/>
+  <rect x="196" y="290" width="376" height="34" rx="10" fill="#0e1422" stroke="#243049"/>
+  <text x="212" y="311" fill="#e7ecf5" font-size="11.5" font-weight="700">Lote A-23</text>
+  <text x="280" y="311" fill="#9aa6bd" font-size="11.5">Disponible · contrato · factura · pagos</text>
+  <text x="560" y="311" fill="#34d399" font-size="11.5" font-weight="700" text-anchor="end">Ver →</text>
+</svg>

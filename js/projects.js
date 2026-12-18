@@ -50,6 +50,30 @@ window.PROJECTS = [
     metrics: ["Probado de punta a punta", "Autoalojado: sin pagar licencias por usuario"],
   },
   {
+    // Fuente: Documents/Business/Cementerio (README, esquema SQL, rutas de la app). Cliente anonimizado.
+    id: "cementerio",
+    image: "assets/projects/cementerio.svg",
+    title: "Sistema de gestión para un cementerio",
+    subtitle: "Software a medida · reemplazo de un sistema heredado",
+    category: "sistemas",
+    year: "2026",
+    status: "Prototipo (pausado)",
+    stack: ["C# / .NET 9", "WPF", "Next.js", "PostgreSQL 17", "EF Core", "Docker"],
+    summary:
+      "Clientes, contratos, lotes, difuntos, facturación y pagos en un solo sistema, en lugar de un programa viejo y difícil de mantener.",
+    problem:
+      "Un cementerio administraba todo con un sistema antiguo sobre SQL Server: difícil de mantener y con la información repartida.",
+    solution: [
+      "Levantamiento con el cliente: entrevista sobre el proceso real y cotización antes de escribir código.",
+      "Base de datos PostgreSQL con clientes, contratos, propiedades (lotes), difuntos, servicios, facturas y pagos, con triggers e índices.",
+      "Bitácora de auditoría (audit_log) para saber quién cambió qué.",
+      "Versión de escritorio (C#/WPF con Entity Framework Core) y una segunda versión web (Next.js) con login y módulos de clientes, contratos, propiedades, facturación y panel.",
+      "Script de migración de datos desde el sistema anterior.",
+    ],
+    human: "La administración decide; el sistema ordena la información y deja rastro de cada cambio.",
+    metrics: ["10 tablas de negocio + auditoría", "2 versiones: escritorio y web"],
+  },
+  {
     id: "reportes",
     image: "assets/projects/reportes.svg", // ilustración propia, no captura (SPEC: sin datos de clientes)
     title: "Reportes de tu negocio en lenguaje humano",
@@ -134,6 +158,123 @@ window.PROJECTS = [
     human: "Es el mismo rigor que aplico hoy a la automatización con IA.",
     metrics: ["15+ servidores", "5 países", "~2 h/mes de trabajo manual eliminadas"],
   },
+
+  // ---------- Universidad (Diplomado en Big Data, CUC). Repos públicos: `repo` agrega el enlace al código. ----------
+  {
+    id: "incofer",
+    image: "assets/projects/incofer.svg",
+    repo: "https://github.com/IsaacRZ/Incofer-Costa-Rica-optimization-and-demand-prediction",
+    title: "Predicción de demanda del tren urbano",
+    subtitle: "INCOFER · proyecto universitario (tech lead, equipo de 3)",
+    category: "universidad",
+    year: "2026",
+    status: "Universidad",
+    stack: ["Python", "PostgreSQL + TimescaleDB", "scikit-learn", "Streamlit", "Docker"],
+    summary:
+      "Cruza los pasajeros diarios del tren con feriados y clima para entender la demanda y predecir qué tan lleno irá.",
+    problem:
+      "¿Qué días y en qué condiciones se llena el tren urbano del Valle Central? Los datos existían, pero separados y sin limpiar.",
+    solution: [
+      "Datos abiertos de ARESEP (pasajeros diarios), feriados de Costa Rica (Nager.Date) y clima histórico (Open-Meteo) de San José, Heredia y Cartago.",
+      "Limpieza automática del CSV (incluye reparar problemas de codificación) y carga de 21.874 filas a PostgreSQL con TimescaleDB.",
+      "Modelos de clasificación del nivel de ocupación (regresión logística, árbol de decisión, random forest) comparados con validación cruzada y ajustados con GridSearchCV.",
+      "Dashboard interactivo en Streamlit para explorar y predecir en vivo.",
+    ],
+    human: "Como tech lead definí la arquitectura: una clase por responsabilidad, fácil de probar por separado.",
+    metrics: ["21.874 registros diarios", "3 fuentes de datos unidas"],
+  },
+  {
+    id: "canasta",
+    image: "assets/projects/canasta.svg",
+    repo: "https://github.com/IsaacRZ/Proyecto-AlmacenesDatos-CanastaBasica",
+    title: "Almacén de datos de la canasta básica",
+    subtitle: "Almacenes de Datos · proyecto universitario",
+    category: "universidad",
+    year: "2026",
+    status: "Universidad",
+    stack: ["PySpark", "DuckDB", "Prophet", "XGBoost", "SHAP"],
+    summary:
+      "Un almacén de datos con más de 5 millones de filas de encuestas del INEC para entender y proyectar la canasta básica hasta 2030.",
+    problem:
+      "¿Cómo ha cambiado el costo de la canasta básica en Costa Rica y qué hogares son más vulnerables? La respuesta estaba repartida en encuestas de 15 años.",
+    solution: [
+      "Modelo dimensional (esquema estrella) con datos públicos del INEC: ENAHO 2010–2025 y ENIGH 2024.",
+      "Pipeline ETL con PySpark y DuckDB: 5.411.856 filas en el almacén.",
+      "Proyección de la canasta básica 2026–2030 con Prophet (error medio MAPE de 14 % en validación cruzada).",
+      "Modelo XGBoost explicado con SHAP para ver qué factores pesan en la vulnerabilidad de un hogar.",
+    ],
+    human: "El modelo se explica, no se presenta como caja negra: SHAP muestra por qué decide lo que decide.",
+    metrics: ["5,4 millones de filas", "Proyección 2026–2030"],
+  },
+  {
+    id: "youtube",
+    image: "assets/projects/youtube.svg",
+    repo: "https://github.com/IsaacRZ/Proyecto-Exploracion-de-Datos-YouTube-Trending",
+    title: "Qué tienen en común los videos en tendencia",
+    subtitle: "Exploración de Datos · proyecto universitario en grupo",
+    category: "universidad",
+    year: "2026",
+    status: "Universidad",
+    stack: ["R", "R Markdown", "PCA", "k-means"],
+    summary:
+      "Análisis de videos en tendencia de YouTube en 10 países para agruparlos por vistas, interacción, duración y antigüedad.",
+    problem:
+      "Entre miles de videos en tendencia, ¿hay perfiles que se repiten? Sirve para pensar qué tipo de contenido funciona.",
+    solution: [
+      "Limpieza y análisis exploratorio completo en R, publicado como reporte HTML reproducible.",
+      "Reducción de variables con PCA para comparar videos en pocas dimensiones.",
+      "Clusterización con k-means, eligiendo la cantidad de grupos con los métodos del codo y la silueta.",
+      "Interpretación de cada grupo como un perfil de video.",
+    ],
+    human: "Los grupos los interpreta una persona; el algoritmo solo propone.",
+    metrics: ["10 países", "Reporte reproducible en HTML"],
+  },
+  {
+    id: "sentimiento",
+    image: "assets/projects/sentimiento.svg",
+    repo: "https://github.com/IsaacRZ/Sentiment-Analysis",
+    title: "¿Qué opinan tus clientes? Análisis de sentimiento",
+    subtitle: "Programación II · proyecto universitario en pareja",
+    category: "universidad",
+    year: "2026",
+    status: "Universidad",
+    stack: ["Python", "Hugging Face Transformers", "VADER", "TextBlob", "spaCy", "SQL Server"],
+    summary:
+      "Clasifica comentarios como positivos, negativos o neutros y compara cuatro métodos distintos sobre los mismos 203 comentarios.",
+    problem:
+      "Leer cientos de comentarios uno por uno no escala. ¿Qué método automático conviene y cuánto difieren entre sí?",
+    solution: [
+      "Comentarios guardados en SQL Server y leídos desde Python.",
+      "Limpieza del texto y comparación de TextBlob, VADER, spaCy + TextBlob y un modelo multilingüe BERT de Hugging Face.",
+      "Gráficos comparativos, correlación entre métodos y nubes de palabras por sentimiento.",
+      "Medición de precisión contra la etiqueta original de cada comentario.",
+    ],
+    human: "La comparación muestra que los métodos no siempre coinciden: por eso un humano revisa antes de decidir.",
+    metrics: ["4 métodos comparados", "203 comentarios"],
+  },
+  {
+    id: "smartcities",
+    image: "assets/projects/smartcities.svg",
+    repo: "https://github.com/IsaacRZ/Proyecto-SmartCities-BigData",
+    title: "Simulación de tráfico para San José",
+    subtitle: "Smart Cities · proyecto universitario de Big Data",
+    category: "universidad",
+    year: "2026",
+    status: "Universidad",
+    stack: ["SUMO", "PySpark", "PostgreSQL + TimescaleDB", "Grafana", "Docker"],
+    summary:
+      "Simula el tráfico de San José, calibrado con datos reales de Barcelona, y lo analiza con herramientas de Big Data.",
+    problem:
+      "¿Cómo probar ideas de movilidad urbana sin tocar una sola calle? Con una simulación alimentada por datos reales.",
+    solution: [
+      "Simulación de tráfico urbano con SUMO sobre el mapa de San José.",
+      "Calibración con datos reales de tráfico de Barcelona.",
+      "Resultados cargados a PostgreSQL con TimescaleDB y procesados con PySpark.",
+      "Paneles de métricas en Grafana; todo levantado con Docker y comandos Make.",
+    ],
+    human: "La simulación apoya decisiones; no las reemplaza.",
+    metrics: ["Pipeline completo: simulación → base de datos → análisis → paneles"],
+  },
 ];
 
 /** Categorías para los filtros (clave → etiqueta visible). */
@@ -141,7 +282,9 @@ window.CATEGORIES = {
   todos: "Todos",
   citas: "Citas",
   documentos: "Documentos y trámites",
+  sistemas: "Sistemas a medida",
   ia: "Reportes con IA",
   web: "Sitios web",
   infra: "Infraestructura",
+  universidad: "Universidad · Big Data",
 };

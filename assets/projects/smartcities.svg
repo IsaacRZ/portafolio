@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Segoe UI, Arial, sans-serif">
+  <!-- Ilustración: red de calles simulada (SUMO) → base de datos → panel tipo Grafana. Esquema genérico. -->
+  <rect width="640" height="360" rx="20" fill="#0e1422"/>
+
+  <!-- Mapa de calles -->
+  <rect x="24" y="24" width="340" height="312" rx="14" fill="#151c2c" stroke="#243049"/>
+  <text x="44" y="54" fill="#e7ecf5" font-size="13" font-weight="700">Simulación SUMO · San José</text>
+  <g stroke="#2b3a57" stroke-width="10" stroke-linecap="round">
+    <line x1="56" y1="110" x2="332" y2="110"/><line x1="56" y1="190" x2="332" y2="190"/><line x1="56" y1="270" x2="332" y2="270"/>
+    <line x1="110" y1="80" x2="110" y2="310"/><line x1="200" y1="80" x2="200" y2="310"/><line x1="290" y1="80" x2="290" y2="310"/>
+  </g>
+  <g stroke="#0e1422" stroke-width="1.2" stroke-dasharray="6 6">
+    <line x1="56" y1="110" x2="332" y2="110"/><line x1="56" y1="190" x2="332" y2="190"/><line x1="56" y1="270" x2="332" y2="270"/>
+    <line x1="110" y1="80" x2="110" y2="310"/><line x1="200" y1="80" x2="200" y2="310"/><line x1="290" y1="80" x2="290" y2="310"/>
+  </g>
+  <!-- Vehículos: congestión en el centro -->
+  <g fill="#f87171"><rect x="150" y="186" width="10" height="7" rx="2"/><rect x="164" y="186" width="10" height="7" rx="2"/><rect x="178" y="186" width="10" height="7" rx="2"/><rect x="214" y="186" width="10" height="7" rx="2"/><rect x="228" y="186" width="10" height="7" rx="2"/><rect x="196" y="150" width="7" height="10" rx="2"/><rect x="196" y="164" width="7" height="10" rx="2"/></g>
+  <g fill="#f59e0b"><rect x="80" y="106" width="10" height="7" rx="2"/><rect x="250" y="106" width="10" height="7" rx="2"/><rect x="286" y="226" width="7" height="10" rx="2"/><rect x="106" y="230" width="7" height="10" rx="2"/></g>
+  <g fill="#34d399"><rect x="150" y="266" width="10" height="7" rx="2"/><rect x="300" y="266" width="10" height="7" rx="2"/><rect x="286" y="140" width="7" height="10" rx="2"/><rect x="230" y="106" width="10" height="7" rx="2"/></g>
+  <!-- Semáforos -->
+  <g><circle cx="200" cy="190" r="9" fill="#0e1422" stroke="#f87171" stroke-width="2"/><circle cx="110" cy="110" r="7" fill="#0e1422" stroke="#34d399" stroke-width="2"/><circle cx="290" cy="270" r="7" fill="#0e1422" stroke="#34d399" stroke-width="2"/></g>
+  <rect x="44" y="300" width="160" height="24" rx="12" fill="#60a5fa" fill-opacity=".14" stroke="#60a5fa" stroke-opacity=".5"/>
+  <text x="124" y="316" fill="#93c5fd" font-size="10.5" font-weight="600" text-anchor="middle">calibrado con datos de Barcelona</text>
+
+  <!-- Flujo -->
+  <g font-size="10.5" font-weight="700" text-anchor="middle">
+    <rect x="380" y="24" width="70" height="40" rx="10" fill="#151c2c" stroke="#243049"/><text x="415" y="49" fill="#e7ecf5">PySpark</text>
+    <rect x="460" y="24" width="76" height="40" rx="10" fill="#151c2c" stroke="#243049"/><text x="498" y="49" fill="#e7ecf5">Timescale</text>
+    <rect x="546" y="24" width="70" height="40" rx="10" fill="#151c2c" stroke="#243049"/><text x="581" y="49" fill="#e7ecf5">Docker</text>
+  </g>
+
+  <!-- Panel tipo Grafana -->
+  <rect x="380" y="78" width="236" height="258" rx="14" fill="#151c2c" stroke="#f59e0b" stroke-opacity=".55"/>
+  <text x="396" y="104" fill="#fbbf24" font-size="12.5" font-weight="700">Panel de métricas</text>
+  <rect x="396" y="116" width="100" height="56" rx="8" fill="#0e1422" stroke="#243049"/>
+  <text x="406" y="134" fill="#9aa6bd" font-size="9.5">velocidad media</text>
+  <text x="406" y="160" fill="#e7ecf5" font-size="18" font-weight="800">↓</text>
+  <polyline points="424,156 438,150 452,158 466,146 486,152" fill="none" stroke="#34d399" stroke-width="1.6"/>
+  <rect x="504" y="116" width="96" height="56" rx="8" fill="#0e1422" stroke="#243049"/>
+  <text x="514" y="134" fill="#9aa6bd" font-size="9.5">vehículos</text>
+  <g fill="#60a5fa"><rect x="516" y="150" width="8" height="14" rx="2"/><rect x="528" y="144" width="8" height="20" rx="2"/><rect x="540" y="140" width="8" height="24" rx="2"/><rect x="552" y="146" width="8" height="18" rx="2"/><rect x="564" y="152" width="8" height="12" rx="2"/><rect x="576" y="138" width="8" height="26" rx="2"/></g>
+  <rect x="396" y="182" width="204" height="138" rx="8" fill="#0e1422" stroke="#243049"/>
+  <text x="406" y="200" fill="#9aa6bd" font-size="9.5">congestión por hora</text>
+  <g stroke="#1c2638"><line x1="406" y1="240" x2="592" y2="240"/><line x1="406" y1="275" x2="592" y2="275"/></g>
+  <polyline points="406,300 426,296 446,282 466,236 486,222 506,262 526,270 546,234 566,226 592,290" fill="none" stroke="#f59e0b" stroke-width="2"/>
+  <g font-size="9" fill="#9aa6bd"><text x="466" y="312" text-anchor="middle">7 a. m.</text><text x="560" y="312" text-anchor="middle">5 p. m.</text></g>
+</svg>
