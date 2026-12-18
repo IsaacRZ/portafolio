@@ -9,8 +9,8 @@ window.PROJECTS = [
     id: "vuce",
     image: "assets/projects/vuce.svg", // ilustración propia, no captura (SPEC: sin datos de clientes)
     title: "Trámites de exportación sin copiar y pegar",
-    subtitle: "VUCE-Procomer · pipeline de documentos",
-    category: "documentos",
+    subtitle: "VUCE-Procomer · sistema a medida para una agencia de aduanas",
+    category: "sistemas",
     year: "2026",
     status: "Piloto",
     stack: ["Python", "FastAPI", "PostgreSQL", "Docker", "GitHub Actions"],
