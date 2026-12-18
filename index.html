@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es-CR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Isaac Rodríguez · Automatización con IA para pymes en Costa Rica</title>
+  <meta name="description" content="Automatizo citas, recordatorios, trámites y reportes de tu negocio con IA, con pruebas y supervisión humana. Piloto gratuito de 2 semanas. Cartago, Costa Rica.">
+  <meta property="og:title" content="Isaac Rodríguez · Automatización con IA para pymes">
+  <meta property="og:description" content="Menos trabajo repetitivo, sin perder el control. Piloto gratuito de 2 semanas.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CR">
+  <meta name="theme-color" content="#0b0f17">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2334d399'/><text x='50' y='68' font-size='52' text-anchor='middle' font-family='Arial' font-weight='bold' fill='%230b0f17'>IR</text></svg>">
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Datos estructurados para buscadores (SPEC R9) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "BIA · Isaac Rodríguez Zúñiga",
+    "description": "Automatización de procesos de negocio con IA, con pruebas y supervisión humana.",
+    "areaServed": "Costa Rica",
+    "address": { "@type": "PostalAddress", "addressLocality": "Cartago", "addressCountry": "CR" },
+    "email": "isaac.rodriguez.zuniga1@gmail.com",
+    "telephone": "+50686267216",
+    "sameAs": ["https://linkedin.com/in/isaacrodriguezz", "https://github.com/IsaacRZ"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <header class="nav" id="top">
+    <div class="wrap nav__inner">
+      <a href="#top" class="brand" aria-label="Inicio">
+        <span class="brand__mark">IR</span><span class="brand__name">Isaac Rodríguez</span>
+      </a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú">☰</button>
+      <nav id="nav-links" class="nav__links" aria-label="Principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#metodo">Cómo trabajo</a>
+        <a href="#calculadora">Calculadora</a>
+        <a href="#piloto" class="btn btn--sm">Piloto gratis</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO (SPEC R1) -->
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div>
+          <p class="eyebrow">Automatización con IA · Cartago, Costa Rica</p>
+          <h1>Menos trabajo repetitivo.<br><span class="accent">Sin perder el control.</span></h1>
+          <p class="lead">Automatizo las citas, los recordatorios, el papeleo y los reportes de tu negocio. La IA hace lo repetitivo; <strong>lo importante sigue en tus manos</strong>.</p>
+          <div class="hero__cta">
+            <a class="btn js-whatsapp" href="#" target="_blank" rel="noopener">Quiero el piloto gratis por WhatsApp</a>
+            <a class="btn btn--ghost" href="#proyectos">Ver proyectos</a>
+          </div>
+          <ul class="facts" aria-label="Respaldo">
+            <li><strong>3,5 años</strong> administrando infraestructura empresarial</li>
+            <li><strong>5 países</strong> usaban la plataforma que mantenía</li>
+            <li><strong>1.300+</strong> pruebas automáticas en mi proyecto más grande</li>
+          </ul>
+        </div>
+
+        <!-- Terminal animada: muestra un flujo típico (decorativa, aria-hidden) -->
+        <div class="terminal" aria-hidden="true">
+          <div class="terminal__bar"><span></span><span></span><span></span><em>flujo · recordatorios</em></div>
+          <pre class="terminal__body" id="terminal"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS (SPEC R2) -->
+    <section id="servicios" class="section">
+      <div class="wrap">
+        <p class="eyebrow">Qué resuelvo</p>
+        <h2>Tres problemas que veo en casi todas las pymes</h2>
+        <div class="cards3">
+          <article class="service">
+            <div class="service__icon">📅</div>
+            <h3>Citas que se olvidan</h3>
+            <p class="service__pain">Clientes que no llegan y horarios chocados.</p>
+            <p>Reservas en línea, sin choques de horario, y recordatorios automáticos 24 h y 2 h antes.</p>
+            <p class="service__out">→ Menos sillas vacías y menos mensajes a mano.</p>
+          </article>
+          <article class="service">
+            <div class="service__icon">📄</div>
+            <h3>Papeleo que se copia a mano</h3>
+            <p class="service__pain">Facturas, correos y formularios que alguien pasa de un lado a otro.</p>
+            <p>Extraigo los datos de PDFs y correos y los dejo listos para que una persona los revise y apruebe.</p>
+            <p class="service__out">→ Menos errores de digitación y menos horas perdidas.</p>
+          </article>
+          <article class="service">
+            <div class="service__icon">📊</div>
+            <h3>Datos que nadie analiza</h3>
+            <p class="service__pain">Ventas e inventario en Excel que nadie tiene tiempo de leer.</p>
+            <p>Reportes automáticos en lenguaje claro: qué subió, qué bajó y qué conviene revisar.</p>
+            <p class="service__out">→ Decisiones con números, sin contratar un analista.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS (SPEC R3): se renderizan desde js/projects.js -->
+    <section id="proyectos" class="section section--alt">
+      <div class="wrap">
+        <p class="eyebrow">Evidencia, no promesas</p>
+        <h2>Proyectos</h2>
+        <p class="muted">Cada proyecto dice su estado real: piloto, MVP o experiencia. Tocá una tarjeta para ver el detalle.</p>
+        <div class="filters" id="filters" role="toolbar" aria-label="Filtrar proyectos"></div>
+        <div class="grid" id="project-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- MÉTODO (SPEC R4) -->
+    <section id="metodo" class="section">
+      <div class="wrap">
+        <p class="eyebrow">Cómo trabajo</p>
+        <h2>La IA no es lo diferente. La disciplina alrededor de la IA, sí.</h2>
+        <ol class="steps">
+          <li><span>01</span><h3>Primero entiendo y escribo</h3><p>Antes de tocar código, escribo cómo funciona tu proceso hoy y qué tiene que pasar. Esa spec es contra lo que se construye y se prueba.</p></li>
+          <li><span>02</span><h3>Pruebas antes de confiar</h3><p>Cada parte tiene pruebas automáticas y revisión de seguridad. Uso <strong>Claude Code</strong> para avanzar rápido, y reviso yo cada cambio.</p></li>
+          <li><span>03</span><h3>Una persona en lo crítico</h3><p>Firmas, pagos y envíos finales nunca se automatizan. La máquina prepara; vos decidís.</p></li>
+          <li><span>04</span><h3>Nada inventado</h3><p>Si falta un dato, el sistema lo marca como pendiente. No adivina. Te lo digo igual a vos: no prometo números que no he medido.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CALCULADORA (SPEC R5) -->
+    <section id="calculadora" class="section section--alt">
+      <div class="wrap calc">
+        <div>
+          <p class="eyebrow">Calculadora</p>
+          <h2>¿Cuánto tiempo se te va en tareas repetitivas?</h2>
+          <p class="muted">Poné tus propios números. Es una estimación para conversar, no una promesa.</p>
+          <form class="calc__form" id="calc-form" onsubmit="return false">
+            <label>Horas por semana en la tarea (copiar datos, confirmar citas, etc.)
+              <input type="range" id="c-hours" min="1" max="40" value="6"><output id="o-hours">6 h</output>
+            </label>
+            <label>Costo por hora de quien la hace (₡)
+              <input type="number" id="c-rate" min="0" step="500" value="3500" inputmode="numeric">
+            </label>
+            <label>Parte que se podría automatizar
+              <input type="range" id="c-pct" min="10" max="90" step="5" value="50"><output id="o-pct">50 %</output>
+            </label>
+          </form>
+        </div>
+        <div class="calc__result" role="status" aria-live="polite">
+          <p>Al mes podrías recuperar</p>
+          <p class="big" id="r-hours">13 h</p>
+          <p>equivalentes a</p>
+          <p class="big big--sm" id="r-money">₡45 500</p>
+          <p class="tiny">Estimación con tus datos (4,33 semanas por mes). El número real se mide en el piloto.</p>
+          <a class="btn js-whatsapp" href="#" target="_blank" rel="noopener">Medirlo en mi negocio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" class="section">
+      <div class="wrap about">
+        <div class="about__avatar" aria-hidden="true">IR</div>
+        <div>
+          <p class="eyebrow">Quién está detrás</p>
+          <h2>Isaac Rodríguez Zúñiga</h2>
+          <p>Fui administrador de sistemas durante 3,5 años en Robert Bosch: servidores Linux, bases de datos y el correo corporativo de una plataforma usada en cinco países. Ahí aprendí que lo que no está probado no está terminado.</p>
+          <p>Hoy aplico ese mismo rigor a automatizar procesos de negocio con IA desde <strong>BIA</strong>, mi estudio en Cartago. Trabajo con n8n, Python, PostgreSQL y Docker, todo autoalojado para que el costo mensual sea bajo.</p>
+          <p class="muted">Diplomado en Big Data (en curso, CUC) · Técnico en servidores Linux · Diplomado en Electrónica · Español nativo, inglés C1.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILOTO (SPEC R6) -->
+    <section id="piloto" class="section section--cta">
+      <div class="wrap">
+        <p class="eyebrow">Sin riesgo</p>
+        <h2>Piloto gratuito de 2 semanas</h2>
+        <ol class="pilot">
+          <li><strong>Conversamos 20 minutos.</strong> Me contás qué tarea te quita más tiempo.</li>
+          <li><strong>Lo monto con tus datos.</strong> Dos semanas funcionando en tu negocio real.</li>
+          <li><strong>Medimos juntos.</strong> Horas ahorradas, errores evitados, qué tal se sintió.</li>
+          <li><strong>Vos decidís.</strong> Si te sirve, seguimos con una suscripción mensual. Si no, no debés nada.</li>
+        </ol>
+        <a class="btn btn--lg js-whatsapp" href="#" target="_blank" rel="noopener">Escribirme por WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- CONTACTO (SPEC R7) -->
+  <footer class="footer" id="contacto">
+    <div class="wrap footer__inner">
+      <div>
+        <p class="brand"><span class="brand__mark">IR</span><span class="brand__name">Isaac Rodríguez · BIA</span></p>
+        <p class="muted">Automatización con IA para pymes · Cartago, Costa Rica</p>
+      </div>
+      <ul class="contact">
+        <li><a class="js-whatsapp" href="#" target="_blank" rel="noopener">WhatsApp +506 8626 7216</a></li>
+        <li><a href="mailto:isaac.rodriguez.zuniga1@gmail.com?subject=Piloto%20de%20automatizaci%C3%B3n">isaac.rodriguez.zuniga1@gmail.com</a></li>
+        <li><a href="https://linkedin.com/in/isaacrodriguezz" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/IsaacRZ" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Modal de detalle de proyecto (lo llena main.js) -->
+  <dialog id="project-modal" class="modal" aria-labelledby="modal-title">
+    <button class="modal__close" id="modal-close" aria-label="Cerrar">✕</button>
+    <div id="modal-content"></div>
+  </dialog>
+
+  <!-- Botón flotante de WhatsApp: siempre visible en móvil -->
+  <a class="fab js-whatsapp" href="#" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">💬</a>
+
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
