@@ -154,6 +154,74 @@ p { margin: 0 0 1em; }
 .fab { position: fixed; right: 18px; bottom: 18px; width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; font-size: 1.6rem; text-decoration: none; background: #25d366; box-shadow: 0 10px 30px -8px rgba(37, 211, 102, .7); z-index: 60; transition: transform .2s; }
 .fab:hover { transform: scale(1.08); }
 
+/* =====================================================================
+   Efectos visuales inspirados en Magic UI (MIT), recreados en CSS puro.
+   Todos se apagan con prefers-reduced-motion (regla al final del archivo).
+   ===================================================================== */
+
+/* Ángulo animable para el borde giratorio (navegadores sin @property lo dejan fijo). */
+@property --angle { syntax: "<angle>"; initial-value: 0deg; inherits: false; }
+
+/* Dot Pattern: puntos sutiles en el hero, desvanecidos hacia los bordes. */
+.hero { position: relative; overflow: hidden; }
+.hero__bg { position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  background-image: radial-gradient(rgba(154, 166, 189, .22) 1px, transparent 1px);
+  background-size: 22px 22px;
+  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 30%, transparent 80%);
+          mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 30%, transparent 80%); }
+.hero__grid { position: relative; z-index: 1; }
+
+/* Animated Gradient Text: el acento del titular recorre verde → azul → violeta. */
+.shine { background: linear-gradient(90deg, var(--accent), var(--accent-2), #a78bfa, var(--accent));
+  background-size: 300% 100%; -webkit-background-clip: text; background-clip: text;
+  color: transparent; animation: shine 7s linear infinite; }
+@keyframes shine { to { background-position: 300% 0; } }
+
+/* Shimmer Button: un destello cruza el botón principal cada pocos segundos. */
+.btn--shimmer { position: relative; overflow: hidden; isolation: isolate; }
+.btn--shimmer::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, .55) 50%, transparent 70%);
+  transform: translateX(-120%); animation: shimmer 3.2s ease-in-out infinite; }
+@keyframes shimmer { 55%, 100% { transform: translateX(120%); } }
+
+/* Border Beam: una luz recorre el borde (máscara que deja visible solo el borde). */
+.beam { position: relative; }
+.beam::after { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.5px; pointer-events: none;
+  background: conic-gradient(from var(--angle), transparent 0 70%, var(--accent) 82%, var(--accent-2) 92%, transparent 100%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor; mask-composite: exclude;
+  animation: beam-spin 6s linear infinite; }
+@keyframes beam-spin { to { --angle: 360deg; } }
+
+/* Magic Card: foco de luz que sigue al cursor (main.js actualiza --mx/--my). */
+.card { background: radial-gradient(380px circle at var(--mx, -400px) var(--my, -400px), rgba(52, 211, 153, .13), transparent 45%), var(--surface); }
+
+/* Marquee: cinta infinita de herramientas; se pausa al pasar el mouse. */
+.marquee { overflow: hidden; padding: 1.1rem 0; border-block: 1px solid var(--line); background: var(--bg-alt);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
+.marquee__track { display: flex; width: max-content; animation: marquee 38s linear infinite; }
+.marquee:hover .marquee__track { animation-play-state: paused; }
+.marquee ul { display: flex; gap: 2.6rem; margin: 0; padding: 0 2.6rem 0 0; list-style: none; }
+.marquee li { color: var(--muted); font: 600 .95rem var(--mono); white-space: nowrap; }
+.marquee li::before { content: "◆"; color: var(--accent); margin-right: .7rem; font-size: .7em; vertical-align: middle; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+
+/* Blur Fade: las secciones entran con desenfoque además del desplazamiento. */
+.reveal { filter: blur(6px); transition: opacity .7s ease, transform .7s ease, filter .7s ease; }
+.reveal.is-visible { filter: none; }
+
+/* ---------- Ilustraciones de proyectos ---------- */
+/* Tarjeta: la imagen ocupa el ancho y hace un zoom leve al pasar el mouse. */
+.card__media { position: relative; display: block; margin: -.4rem -.4rem .6rem; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); aspect-ratio: 16 / 9; background: #0e1422; }
+.card__media img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+.card:hover .card__media img, .card:focus-visible .card__media img { transform: scale(1.04); }
+.card__label { position: absolute; right: 8px; bottom: 8px; background: rgba(7, 10, 16, .78); color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: .1em .6em; font: .68rem var(--mono); backdrop-filter: blur(4px); }
+/* Modal: ilustración grande arriba del detalle. */
+.modal__media { margin: 0 0 1.4rem; clear: both; }
+.modal__media img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); }
+.modal__media figcaption { color: var(--muted); font-size: .78rem; margin-top: .4rem; text-align: center; }
+
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
   .hero__grid, .calc { grid-template-columns: 1fr; }

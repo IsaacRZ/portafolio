@@ -7,6 +7,7 @@
 window.PROJECTS = [
   {
     id: "vuce",
+    image: "assets/projects/vuce.svg", // ilustración propia, no captura (SPEC: sin datos de clientes)
     title: "Trámites de exportación sin copiar y pegar",
     subtitle: "VUCE-Procomer · pipeline de documentos",
     category: "documentos",
@@ -28,6 +29,7 @@ window.PROJECTS = [
   },
   {
     id: "citas",
+    image: "assets/projects/citas.svg", // ilustración propia, no captura (SPEC: sin datos de clientes)
     title: "Que nadie falte a la cita",
     subtitle: "BIA · plataforma de citas y recordatorios",
     category: "citas",
@@ -49,6 +51,7 @@ window.PROJECTS = [
   },
   {
     id: "reportes",
+    image: "assets/projects/reportes.svg", // ilustración propia, no captura (SPEC: sin datos de clientes)
     title: "Reportes de tu negocio en lenguaje humano",
     subtitle: "BIA · MVP de reportes con IA",
     category: "ia",
@@ -69,6 +72,7 @@ window.PROJECTS = [
   },
   {
     id: "pragmatico",
+    image: "assets/projects/pragmatico.svg", // ilustración propia, no captura (SPEC: sin datos de clientes)
     title: "Sitio web de un gastrobar",
     subtitle: "Pragmático · sitio web",
     category: "web",
@@ -89,6 +93,7 @@ window.PROJECTS = [
   },
   {
     id: "duas",
+    image: "assets/projects/duas.svg", // ilustración propia, no captura (SPEC: sin datos de clientes)
     title: "De una grabación de 95 minutos a una spec",
     subtitle: "ConfirmacionDUAS · levantamiento de procesos",
     category: "documentos",
@@ -109,6 +114,7 @@ window.PROJECTS = [
   },
   {
     id: "infra",
+    image: "assets/projects/infra.svg", // ilustración propia, no captura (SPEC: sin datos de clientes)
     title: "Infraestructura empresarial en 5 países",
     subtitle: "Robert Bosch · Administrador de sistemas (2022–2025)",
     category: "infra",

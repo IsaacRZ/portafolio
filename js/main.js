@@ -107,6 +107,11 @@
     grid.innerHTML = list.map(function (p) {
       return (
         '<button type="button" class="card" data-id="' + esc(p.id) + '">' +
+          // Ilustración del proyecto (si tiene). Rotulada para no confundirla con una captura real.
+          (p.image
+            ? '<span class="card__media"><img src="' + esc(p.image) + '" alt="Ilustración: ' + esc(p.title) +
+              '" width="640" height="360" loading="lazy" decoding="async"><span class="card__label">Ilustración</span></span>'
+            : "") +
           '<span class="card__top"><span class="badge">' + esc(p.status) + '</span><span class="card__year">' + esc(p.year) + "</span></span>" +
           '<span class="card__title">' + esc(p.title) + "</span>" +
           '<span class="card__sub">' + esc(p.subtitle) + "</span>" +
@@ -134,6 +139,10 @@
     if (!p) return;
     lastFocus = document.activeElement;
     modalContent.innerHTML =
+      (p.image
+        ? '<figure class="modal__media"><img src="' + esc(p.image) + '" alt="Ilustración: ' + esc(p.title) +
+          '" width="640" height="360"><figcaption>Ilustración del sistema con datos genéricos</figcaption></figure>'
+        : "") +
       '<p class="eyebrow">' + esc(p.subtitle) + "</p>" +
       '<h3 id="modal-title">' + esc(p.title) + "</h3>" +
       '<p><span class="badge">' + esc(p.status) + "</span> <span class=\"muted\">" + esc(p.year) + "</span></p>" +
@@ -182,6 +191,51 @@
   }
   [hIn, rIn, pIn].forEach(function (el) { el.addEventListener("input", calc); });
   calc();
+
+  // ---------- Efectos inspirados en Magic UI (ver styles.css) ----------
+
+  // Marquee: duplica la lista (oculta para lectores de pantalla) para que el bucle no tenga corte.
+  var track = document.querySelector(".marquee__track");
+  if (track) {
+    var clone = track.firstElementChild.cloneNode(true);
+    clone.setAttribute("aria-hidden", "true");
+    track.appendChild(clone);
+  }
+
+  // Magic Card: guarda la posición del cursor dentro de la tarjeta para el foco de luz.
+  // Se delega en la grilla porque las tarjetas se regeneran al filtrar.
+  grid.addEventListener("pointermove", function (e) {
+    var card = e.target.closest(".card");
+    if (!card) return;
+    var r = card.getBoundingClientRect();
+    card.style.setProperty("--mx", (e.clientX - r.left) + "px");
+    card.style.setProperty("--my", (e.clientY - r.top) + "px");
+  });
+
+  // Number Ticker: cuenta de 0 al valor final cuando la cifra entra en pantalla.
+  // El HTML ya trae el texto final, así que sin JS o con movimiento reducido se ve igual.
+  function formatNum(n, dec) {
+    if (dec) return n.toFixed(dec).replace(".", ",");
+    return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+  }
+  var tickers = document.querySelectorAll("[data-to]");
+  if (!reduceMotion && "IntersectionObserver" in window) {
+    var tickIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        tickIO.unobserve(en.target);
+        var el = en.target, to = Number(el.dataset.to), dec = Number(el.dataset.dec || 0);
+        var suf = el.dataset.suf || "", start = performance.now(), dur = 1400;
+        (function step(now) {
+          var t = Math.min(1, (now - start) / dur);
+          var eased = 1 - Math.pow(1 - t, 3); // ease-out cúbico: rápido al inicio, frena al final
+          el.textContent = formatNum(to * eased, dec) + suf;
+          if (t < 1) requestAnimationFrame(step);
+        })(start);
+      });
+    }, { threshold: 0.6 });
+    tickers.forEach(function (el) { tickIO.observe(el); });
+  }
 
   // ---------- Revelado suave de secciones al hacer scroll ----------
   if (!reduceMotion && "IntersectionObserver" in window) {

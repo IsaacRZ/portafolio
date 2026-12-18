@@ -14,6 +14,7 @@ Dueños de negocios de servicios (barberías, talleres, salones, clínicas peque
 | R1 | Hero con propuesta de valor y CTA | CTA a WhatsApp visible sin scroll en móvil 375px |
 | R2 | Servicios (3 máx.) | Cada uno dice problema → qué se automatiza → resultado esperado |
 | R3 | Proyectos filtrables | Filtros por categoría; cada tarjeta abre un detalle (modal) con problema, solución, stack, estado |
+| R3.1 | Visual por proyecto | Cada proyecto tiene una ilustración SVG en `assets/projects/` rotulada "Ilustración". Capturas reales solo si no muestran datos de clientes ni portales gubernamentales |
 | R4 | "Cómo trabajo" | Los 4 principios: spec primero, tests, humano en lo crítico, nada inventado |
 | R5 | Calculadora interactiva | El visitante mete SUS números; resultado rotulado como estimación |
 | R6 | Oferta piloto | Piloto gratuito de 2 semanas, pasos claros |
