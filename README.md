@@ -1,6 +1,8 @@
 # Portafolio · Isaac Rodríguez (BIA)
 
 Sitio de una página para conseguir clientes de automatización con IA en Costa Rica.
+
+**En vivo:** https://isaacrz.github.io/portafolio/ (GitHub Pages, rama `master`; cada push lo actualiza)
 Spec: [SPEC.md](SPEC.md) · Decisiones: [docs/adr/](docs/adr/)
 
 ## Levantar en local
