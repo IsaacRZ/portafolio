@@ -2,7 +2,7 @@
 
 ## Lucide (íconos)
 
-https://github.com/lucide-icons/lucide. Se copiaron los trazos SVG de los íconos calendar-check, file-text, chart-line, hand, bell-ring, message-circle, menu, x, check-check, arrow-right y map-pin dentro de `index.html`.
+https://github.com/lucide-icons/lucide. Se copiaron los trazos SVG de los íconos calendar-check, file-text, chart-line, message-circle, menu y x dentro de `index.html`, y los trazos de bell-ring y check-check dentro de la ilustración del hero.
 
 ```
 ISC License
