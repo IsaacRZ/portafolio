@@ -20,7 +20,7 @@ Segundo público: reclutadores de roles de automatización con IA, datos y cloud
 | R3.1 | Visual por proyecto | Cada proyecto tiene una ilustración SVG en `assets/projects/` rotulada "Ilustración". Capturas reales solo si no muestran datos de clientes ni portales gubernamentales |
 | R4 | "Cómo trabajo" | Los 4 principios: spec primero, tests, humano en lo crítico, nada inventado |
 | R5 | Calculadora interactiva | El visitante mete SUS números; resultado rotulado como estimación |
-| R6 | Oferta piloto | Piloto gratuito de 2 semanas, pasos claros |
+| R6 | Oferta piloto | Piloto gratuito: montaje en menos de un mes (sin prometer plazo exacto) y 2 semanas de prueba en uso real, pasos claros |
 | R7 | Contacto | WhatsApp con mensaje prellenado, email, LinkedIn, GitHub |
 | R8 | Accesible y rápido | Sin dependencias externas de JS; respeta `prefers-reduced-motion`; navegable con teclado; modal cierra con Esc |
 | R9 | SEO básico | `<title>`, meta description, Open Graph, JSON-LD `ProfessionalService` |
