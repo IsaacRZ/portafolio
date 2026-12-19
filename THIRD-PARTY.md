@@ -53,3 +53,10 @@ SOFTWARE.
 ## Magic UI (ideas de efectos)
 
 https://github.com/magicuidesign/magicui (MIT). No se copió código: los efectos se recrearon en CSS propio.
+
+## Logos de la cinta de tecnologías
+
+- **Simple Icons** (https://simpleicons.org, CC0 1.0): trazos SVG de PostgreSQL, Docker, FastAPI, Claude, GitHub Actions, Astro y Grafana, incrustados con su color de marca.
+- **Python**: logo oficial de la Python Software Foundation, con sus dos colores en plano. Se usa solo para nombrar el lenguaje, según la política de marcas de la PSF.
+- **n8n** y **Tux (Linux)**: versiones simplificadas dibujadas a mano para este sitio, en los colores de cada marca.
+- Los nombres y logos son marcas de sus dueños; aparecen solo para indicar con qué herramientas trabajo.
