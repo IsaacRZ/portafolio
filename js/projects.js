@@ -140,7 +140,7 @@ window.PROJECTS = [
     id: "infra",
     image: "assets/projects/infra.svg", // ilustración propia, no captura (SPEC: sin datos de clientes)
     title: "Infraestructura empresarial en 5 países",
-    subtitle: "Robert Bosch · Administrador de sistemas (2022–2025)",
+    subtitle: "Bosch · Administrador de sistemas (2022–2025)",
     category: "infra",
     year: "2022–2025",
     status: "Experiencia",
